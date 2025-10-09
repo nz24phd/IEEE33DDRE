@@ -1,0 +1,84 @@
+==> torch version: 2.0.1+cu117
+==> cudnn version: 8500
+==> Cmd:
+['/home/cyx2131522/diffusion-ts/main.py']
+==> args:
+  config_file: Config/solar.yaml
+  cudnn_deterministic: False
+  feature_hallucination: 1
+  gpu: 1
+  milestone: 9
+  missing_ratio: 0.0
+  mode: predict
+  name: solar
+  opts: []
+  output: OUTPUT
+  pred_len: 24
+  sample: 0
+  save_dir: OUTPUT/solar
+  seed: 12345
+  tensorboard: False
+  train: 1
+==> torch version: 2.0.1+cu117
+==> cudnn version: 8500
+==> Cmd:
+['/home/cyx2131522/diffusion-ts/main.py']
+==> args:
+  config_file: Config/solar.yaml
+  cudnn_deterministic: False
+  feature_hallucination: 1
+  gpu: 1
+  milestone: 9
+  missing_ratio: 0.0
+  mode: predict
+  name: solar
+  opts: []
+  output: OUTPUT
+  pred_len: 24
+  sample: 0
+  save_dir: OUTPUT/solar
+  seed: 12345
+  tensorboard: False
+  train: 1
+==> torch version: 2.0.1+cu117
+==> cudnn version: 8500
+==> Cmd:
+['/home/cyx2131522/diffusion-ts/main.py']
+==> args:
+  config_file: Config/solar.yaml
+  cudnn_deterministic: False
+  feature_hallucination: 1
+  gpu: 0
+  milestone: 9
+  missing_ratio: 0.0
+  mode: predict
+  name: solar
+  opts: []
+  output: OUTPUT
+  pred_len: 24
+  sample: 0
+  save_dir: OUTPUT/solar
+  seed: 12345
+  tensorboard: False
+  train: 1
+==> torch version: 2.0.1+cu117
+==> cudnn version: 8500
+==> Cmd:
+['/home/cyx2131522/diffusion-ts/main.py']
+==> args:
+  config_file: Config/solar.yaml
+  cudnn_deterministic: False
+  feature_hallucination: 1
+  gpu: 0
+  milestone: 9
+  missing_ratio: 0.0
+  mode: predict
+  name: solar
+  opts: []
+  output: OUTPUT
+  pred_len: 24
+  sample: 0
+  save_dir: OUTPUT/solar
+  seed: 12345
+  tensorboard: False
+  train: 0

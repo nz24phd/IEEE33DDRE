@@ -1,0 +1,42 @@
+==> torch version: 2.0.1+cu117
+==> cudnn version: 8500
+==> Cmd:
+['/home/cyx2131522/diffusion-ts/main.py']
+==> args:
+  config_file: Config/wind.yaml
+  cudnn_deterministic: False
+  feature_hallucination: 0
+  gpu: 1
+  milestone: 9
+  missing_ratio: 0.0
+  mode: predict
+  name: wind
+  opts: []
+  output: OUTPUT
+  pred_len: 24
+  sample: 0
+  save_dir: OUTPUT/wind
+  seed: 12345
+  tensorboard: False
+  train: 1
+==> torch version: 2.0.1+cu117
+==> cudnn version: 8500
+==> Cmd:
+['/home/cyx2131522/diffusion-ts/main.py']
+==> args:
+  config_file: Config/wind.yaml
+  cudnn_deterministic: False
+  feature_hallucination: 0
+  gpu: 1
+  milestone: 9
+  missing_ratio: 0.0
+  mode: predict
+  name: wind
+  opts: []
+  output: OUTPUT
+  pred_len: 24
+  sample: 0
+  save_dir: OUTPUT/wind
+  seed: 12345
+  tensorboard: False
+  train: 0
