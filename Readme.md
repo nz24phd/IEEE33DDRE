@@ -55,7 +55,7 @@ DDRE-33-CHIME/
 │───Models/                             # Main model architecture
 │   │───Diffusion/                      # Time series diffusion model
 │   │───ts2vec/                         # Time series encoding
-│   │───feature_hallucination.py        # Zero-shot learning scripts
+│   │───feature_hallucination.py        # Feature Hallucination module
 │   └───...
 │───OUTPUT/                             # Output directory
 │   │───solar/                          # Generated time series (Solar)
